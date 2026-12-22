@@ -185,7 +185,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Security settings
 
-DEBUG = os.getenv("DEBUG", "True").lower() in ("true", "1", "yes")
+DEBUG = os.getenv("DEBUG", "False").lower() in ("true", "1", "yes")
 
 SECRET_KEY = os.getenv(
     "SECRET_KEY",
@@ -205,7 +205,7 @@ ALLOWED_HOSTS = [
     host.strip()
     for host in os.getenv(
         "ALLOWED_HOSTS",
-        "localhost,127.0.0.1"
+        "localhost,127.0.0.1,https://shrey1301.pythonanywhere.com/"
     ).split(",")
     if host.strip()
 ]

@@ -53,7 +53,7 @@ function Register() {
                 setLoading(true);
 
                 await api.post(
-                    "notes/register/",
+                    "api/notes/register/",
                     {
                         username,
                         email,

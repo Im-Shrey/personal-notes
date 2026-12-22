@@ -47,7 +47,7 @@ function Login() {
       setLoading(true);
 
       const response =
-        await api.post("token/", {
+        await api.post("api/token/", {
           username,
           password,
         });
