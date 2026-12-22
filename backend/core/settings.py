@@ -201,15 +201,20 @@ if not SECRET_KEY:
 
 # Hosts
 
-ALLOWED_HOSTS = [
-    host.strip()
-    for host in os.getenv(
-        "ALLOWED_HOSTS",
-        "localhost,127.0.0.1,https://shrey1301.pythonanywhere.com/"
-    ).split(",")
-    if host.strip()
-]
+# ALLOWED_HOSTS = [
+#     host.strip()
+#     for host in os.getenv(
+#         "ALLOWED_HOSTS",
+#         "localhost,127.0.0.1,https://shrey1301.pythonanywhere.com/"
+#     ).split(",")
+#     if host.strip()
+# ]
 
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "shrey1301.pythonanywhere.com",
+]
 
 # CSRF trusted origins
 
