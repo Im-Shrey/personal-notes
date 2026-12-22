@@ -2,7 +2,7 @@ import api from "./axios";
 
 export const getNotes = async (token) => {
     const response = await api.get(
-        "notes/",
+        "api/notes/",
         {
             headers: {
                 Authorization:
