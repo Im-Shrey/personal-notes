@@ -126,7 +126,7 @@ function Login() {
               mb-6
             "
           >
-            📒 Personal Notes
+            Personal Notes
           </h1>
 
           <p
@@ -149,15 +149,15 @@ function Login() {
             "
           >
 
-            <p>✅ Secure Authentication</p>
+            <p>Secure Authentication</p>
 
-            <p>📂 Categories</p>
+            <p>Categories</p>
 
-            <p>🔍 Smart Search</p>
+            <p>Smart Search</p>
 
-            <p>📌 Pin Important Notes</p>
+            <p>Pin Important Notes</p>
 
-            <p>🌙 Dark Mode</p>
+            <p>Dark Mode</p>
 
           </div>
 
@@ -191,7 +191,7 @@ function Login() {
                 mb-2
               "
             >
-              Welcome Back 👋
+              Welcome Back
             </h2>
 
             <p

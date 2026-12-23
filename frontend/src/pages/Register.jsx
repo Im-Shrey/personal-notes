@@ -133,7 +133,7 @@ function Register() {
                             mb-6
                         "
                     >
-                        📒 Personal Notes
+                        Personal Notes
                     </h1>
 
                     <p
@@ -156,15 +156,15 @@ function Register() {
                         "
                     >
 
-                        <p>✅ Secure Authentication</p>
+                        <p>Secure Authentication</p>
 
-                        <p>📂 Categories</p>
+                        <p>Categories</p>
 
-                        <p>🔍 Smart Search</p>
+                        <p>Smart Search</p>
 
-                        <p>📌 Pin Important Notes</p>
+                        <p>Pin Important Notes</p>
 
-                        <p>🌙 Dark Mode</p>
+                        <p>Dark Mode</p>
 
                     </div>
 
@@ -200,7 +200,7 @@ function Register() {
                                 mb-2
                             "
                         >
-                            Create Account ✨
+                            Create Account
                         </h2>
 
                         <p
