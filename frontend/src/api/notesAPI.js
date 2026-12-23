@@ -21,7 +21,7 @@ export const createNote = async (
 
     const response =
         await api.post(
-            "notes/create/",
+            "api/notes/create/",
             noteData,
             {
                 headers: {
@@ -40,7 +40,7 @@ export const deleteNote = async (
 ) => {
 
     await api.delete(
-        `notes/${noteId}/`,
+        `api/notes/${noteId}/`,
         {
             headers: {
                 Authorization:
@@ -59,7 +59,7 @@ export const updateNote = async (
 
     const response =
         await api.put(
-            `notes/${noteId}/`,
+            `api/notes/${noteId}/`,
             noteData,
             {
                 headers: {
