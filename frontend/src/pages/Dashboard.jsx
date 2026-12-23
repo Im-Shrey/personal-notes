@@ -835,18 +835,37 @@ function Dashboard() {
                                         max-w-lg
                                     `}
                                 >
-                                    <h2 className={`
+                                    <div className="flex justify-between items-center mb-4">
+
+                                        <h2 className={`
                                             text-2xl
                                             font-bold
-                                            mb-4
                                             ${darkMode
                                                 ? "text-white"
                                                 : "text-black"
                                             }
-                                        `}
-                                    >
-                                        Create Note
-                                    </h2>
+                                        `}>
+                                            Create Note
+                                        </h2>
+
+                                        <button
+                                            type="button"
+                                            onClick={() => setShowModal(false)}
+                                            className={`
+                                                text-2xl
+                                                font-bold
+                                                ${darkMode
+                                                    ? "text-gray-300 hover:text-white"
+                                                    : "text-gray-500 hover:text-black"
+                                                }
+                                                transition
+                                            `}
+                                            aria-label="Close create note form"
+                                        >
+                                            &times;
+                                        </button>
+
+                                    </div>
 
                                     <input
                                         type="text"
